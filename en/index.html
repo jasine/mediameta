@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inspect media parameters, compare versions, locate content with local AI and OCR, run technical checks, and export evidence in one native macOS workspace.">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>MediaMeta — A media inspection workspace for Mac</title>
+  <link rel="icon" href="../assets/favicon-32.png?v=20261011-icon" type="image/png" sizes="32x32">
+  <link rel="icon" href="../assets/favicon-16.png?v=20261011-icon" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=20261011-icon" sizes="180x180">
+  <link rel="alternate" hreflang="zh-Hans" href="../index.html">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <script src="../language.js?v=20261025"></script>
+  <script src="../theme.js?v=20261025"></script>
+  <link rel="stylesheet" href="../styles.css?v=20261025-design">
+  <script src="../script.js?v=20261025-design" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a><header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="MediaMeta home"><img src="../assets/app-icon.png?v=20261011-icon" width="40" height="40" alt=""><span>MediaMeta</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="navigation" hidden>Menu<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a class="nav-link" href="#features">Features<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+      <a class="nav-link" href="#analysis">AI detection<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+      <a class="nav-link" href="guide.html">Guide<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+      <a class="nav-cta" href="#download">Get the app<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switch" role="group" aria-label="Language / 语言"><a class="language-link" data-language-choice="zh-Hans" href="../index.html?lang=zh-Hans" lang="zh-Hans">中文</a><a class="language-link" data-language-choice="en" href="index.html?lang=en" lang="en" aria-current="true">English</a></div>
+      <div class="theme-control" hidden><label class="visually-hidden" for="theme-preference">Website appearance</label><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18V3Z" /><circle cx="12" cy="12" r="9" /></svg><select id="theme-preference" aria-label="Website appearance"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
+    </div>
+  </div>
+</header><main id="main">
+  <section class="hero container" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title">Understand your media.<br><span>Find what changed.</span></h1>
+      <p class="hero-description">Use local AI to find people and vehicles, then review their tracks. Locate text and clock watermarks with OCR. Frame-number seeking, independent Quick View windows and version comparison take you back to the relevant frame.</p>
+      <div class="hero-actions"><a class="button primary" href="#download">Get MediaMeta<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v13M6 11l6 6 6-6M5 21h14" /></svg></a><a class="text-link" href="#analysis">See AI in action<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+      <p class="compatibility">macOS 14+ · Apple Silicon · Local test build</p>
+      <ul class="hero-facts"><li>Native macOS</li><li>Local AI &amp; OCR</li><li>中文 / English</li></ul>
+    </div>
+    <div class="product-frame" id="product">
+      <div class="product-heading"><div class="product-tabs" role="tablist" aria-label="Choose a workspace screenshot" hidden><button id="tab-overview" role="tab" aria-selected="true" aria-controls="panel-overview" tabindex="0">File workspace</button><button id="tab-comparison" role="tab" aria-selected="false" aria-controls="panel-comparison" tabindex="-1">Version comparison</button></div><a href="guide.html#workspace">Explore the workspace<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+      <div class="product-panels">
+        <figure id="panel-overview" role="tabpanel" aria-labelledby="tab-overview"><img data-localized-image src="../assets/workspace-en.webp" width="1800" height="1180" alt="The current MediaMeta workspace: library, player and persistent AI tools, with parameters, checks, and playback advice on the right." loading="eager" decoding="async"><figcaption>Library, player, analysis tools, and inspector. One file, one continuous context.</figcaption></figure>
+        <figure id="panel-comparison" role="tabpanel" aria-labelledby="tab-comparison" hidden><img data-localized-image src="../assets/comparison-current-en.webp" width="1800" height="1180" alt="Multi-file parameter comparison with a baseline, differing fields, and adjustable comparison settings." loading="lazy" decoding="async"><figcaption>Compare parameter differences; picture and sound consistency are checked separately.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section class="container workflow-bar" aria-label="Explore by task">
+    <a class="workflow-link" href="#features">Understand parameters<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a><a class="workflow-link" href="#comparison">Compare versions<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a><a class="workflow-link" href="#analysis">AI &amp; OCR<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a><a class="workflow-link" href="#checks">Check &amp; export<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+  </section>
+  <section class="analysis-section" id="analysis" aria-labelledby="analysis-title">
+    <div class="container">
+      <div class="analysis-heading"><h2 id="analysis-title">Let AI find the subject.<br><span>Go straight to the frame.</span></h2><p>Detect and track 80 classes of objects, including people and vehicles, on your Mac. Overlays, class timelines and a track list show the first and last observed moments. Click a track to return to a matching frame.</p></div>
+      <div class="analysis-layout">
+        <figure class="analysis-visual"><img data-localized-image src="../assets/ai-detection-en.webp" width="1152" height="1420" alt="AI detection results: English person and bus labels with confidence scores on the frame, plus English category timelines showing matching frames." loading="lazy" decoding="async"><figcaption>Detection boxes and category timelines stay linked. Select a match to return to its frame.</figcaption></figure>
+        <div class="analysis-copy"><h3>From detecting a subject to finding a frame you can review.</h3><ul class="detail-list"><li><strong>Find observed moments by track</strong><span>Review each track’s class, ID, first and last matches, and observation count. Click a track to seek to its first match under the current filters, or review matches by class.</span></li><li><strong>Focus on an area</strong><span>Draw a rectangular or polygonal ROI and adjust confidence thresholds by class. Overlays, timelines, tracks and statistics update together without reassigning track IDs when filters change.</span></li><li><strong>Export the evidence with annotations</strong><span>Choose a range and export annotated frames or video, with optional track IDs. Exports retain the filters selected when they start, so you can review the evidence before saving it.</span></li></ul><p class="analysis-models">YOLO26 Nano / RF-DETR Nano · Local Core ML inference · No cloud account</p></div>
+      </div>
+      <ol class="analysis-flow" aria-label="AI analysis steps"><li>Choose a range and model</li><li>Find frames by category</li><li>Review and export</li></ol>
+      <div class="ocr-feature"><div><h3>Follow text and time watermarks along the timeline, too.</h3><p>OCR extracts on-screen text and locates its moments. Select a clock watermark region to compare the displayed clock with elapsed video time and inspect frames around suspected jumps. Markers and waveforms keep your review in context.</p></div><a class="text-link" href="guide.html#analysis">Explore AI &amp; OCR<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+      <p class="analysis-boundary">Detection and tracking help locate and review footage; they do not establish identity, unique person counts or links across videos. Track IDs apply only within one analysis. Sampling can miss brief appearances, and unanalyzed ranges do not establish absence.</p>
+    </div>
+  </section>
+  <section class="section container" id="features" aria-labelledby="features-title">
+    <div class="section-heading"><h2 id="features-title">From parameters to picture,<br>in one workspace.</h2><p>Start with the information you need. Reach for raw fields, track mapping, and advanced controls when the task calls for them.</p></div>
+    <div class="feature-grid">
+      <article class="feature-item"><h3>Understand the file, not just its fields.</h3><p>Read common parameters first, then explore container, video, audio, and subtitle tracks. Search fields, read explanations, or open the raw JSON.</p><a class="text-link" href="guide.html#parameters">Learn about parameters<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></article>
+      <article class="feature-item" id="comparison"><h3>See what changed between versions.</h3><p>Compare multiple versions against a baseline. Normalize codecs and units, adjust numeric tolerances and ignored fields, and resolve ambiguous track matches manually.</p><a class="text-link" href="guide.html#comparison">Explore both kinds of comparison<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></article>
+      <article class="feature-item"><h3>Check a batch against your requirements.</h3><p>Use a shared parameter checklist or draft a template from a reference video. Separate mismatches, review items, and unknowns; expand passing items on demand. Parameter compliance is not a complete quality assessment.</p><a class="text-link" href="#templates">Build a checklist from a reference<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></article>
+      <article class="feature-item"><h3>Review in separate windows.</h3><p>Each tab is an independent workspace. Open several files in Quick View, each with its own playback state and Dock preview. Seek by frame number in the workbench or Quick View; temporary files enter your library only when you explicitly import them.</p><a class="text-link" href="guide.html#workspace">Explore workspaces and Quick View<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></article>
+    </div>
+  </section>
+
+  <section class="section container template-layout" id="templates" aria-labelledby="template-title">
+    <div class="template-copy"><h2 id="template-title">This time’s reference.<br>Next time’s checklist.</h2><p>In the parameter page’s More menu, choose “Use as check reference…” to draft editable rules from a parsed video.</p><p>Select the codecs, dimensions, frame rate, or audio parameters that must match. Review values, tolerances, and track matching, then save for single-file or batch checks.</p><a class="text-link" href="guide.html#templates">Read the template guide<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+    <div class="template-visual"><div class="source-file"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v6h5M10 12l5 3-5 3z" /></svg><div><strong>reference.mp4</strong><span>Reference → Review draft → Save checklist</span></div></div><div class="rule-preview"><h3>Delivery parameter checklist</h3><dl><div><dt>Video codec</dt><dd>AVC (H.264)</dd></div><div><dt>Dimensions</dt><dd>1920 × 1080</dd></div><div><dt>Frame rate</dt><dd>25 fps <small>± 0.001</small></dd></div><div><dt>Audio sample rate</dt><dd>48,000 Hz</dd></div></dl></div><p class="visual-note">Workflow illustration, not an app screenshot. Available fields depend on parsing; a template is not quality certification.</p></div>
+  </section>
+  <section class="section container checks-layout" id="checks" aria-labelledby="checks-title">
+    <div><h2 id="checks-title">Know what was checked.<br>Export that evidence.</h2><p>Technical checks, picture and sound checks, and parameter checklists have separate records. Export reports that have actually run, with their range, tracks, rules, and unknowns intact.</p><a class="text-link" href="guide.html#reports">Choose the right report<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+    <div class="check-types"><article><h3>Technical checks</h3><p>Inspect container structure, indexing, timelines, or decoding on demand. The required ffprobe / ffmpeg tools are bundled.</p></article><article><h3>Picture &amp; sound checks</h3><p>Compare content evidence for selected ranges and tracks. Matching samples do not prove whole-file identity, visual quality, listening quality, or synchronization.</p></article><article><h3>Parameter checklists &amp; automation</h3><p>Read reports offline, or connect CLI, machine-readable JSON, JUnit, and CI commands to a developer workflow.</p></article></div>
+  </section>
+  <section class="section container" id="workflow" aria-labelledby="workflow-title">
+    <div class="section-heading"><h2 id="workflow-title">From source to delivery,<br>with fewer detours.</h2><a class="text-link" href="guide.html">The complete guide<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+    <ol class="workflow"><li><span class="step">1</span><h3>Add &amp; organize</h3><p>Drop in files or folders, then search, filter, and select. Pause, cancel, or retry the parsing queue.</p></li><li><span class="step">2</span><h3>Compare &amp; locate</h3><p>Compare versions and locate issues with frame numbers, object tracks, OCR or markers. Review files in independent Quick View windows; choose a range before running the checks you need.</p></li><li><span class="step">3</span><h3>Review &amp; export</h3><p>Review against a checklist and inspect privacy fields before sharing. Take a report, frame, or clip—not an unqualified “pass.”</p></li></ol>
+    <div class="privacy-note"><div><h3>On-device media. Transparent data flow.</h3><p>Parsing, content analysis, and local AI do not require media uploads. Link checks request the address you specify. App diagnostics are enabled by default when configured and can be disabled in Settings; feedback separately asks you to confirm what is sent.</p><p>Pre-sharing checks read parsed privacy fields and additional tracks. They do not scan faces, voices, or filenames, or remove information automatically.</p></div><a class="text-link" href="guide.html#privacy">Read privacy &amp; limitations<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+  </section>
+  <section class="section container faq-section" id="faq" aria-labelledby="faq-title"><div><h2 id="faq-title">Before you start,<br>a few things to know.</h2><p>What it can do—and what it cannot prove.</p></div><div class="faq-list"><details><summary>Is MediaMeta an official MediaInfo app?</summary><p>MediaMeta is an independent native macOS workspace using bundled MediaInfoLib for parsing. It is not an official MediaInfo client. Bundled ffprobe is available as a fallback parser.</p></details>
+<details><summary>Does a passing check mean the whole file is problem-free?</summary><p>No. Parameter checklists evaluate specified fields. Content checks cover selected ranges, tracks, and modes; technical checks record what actually ran. Playback, completed decoding, and matching parameters are different kinds of evidence.</p></details>
+<details><summary>Do AI and OCR upload my media?</summary><p>Local AI and OCR process media on your Mac without requiring media uploads. Results help you locate and review content, not certify authenticity or overall quality. Diagnostics and explicit link requests are separate data flows described in the privacy guide.</p></details>
+<details><summary>Do I need additional tools?</summary><p>The current test build includes MediaInfoLib, ffprobe / ffmpeg, and AI / OCR models. No extra Python or media-tool installation is needed. Check tool status in Settings; local recognition needs no first-run model download.</p></details>
+<details><summary>Does the pre-sharing check remove private information?</summary><p>No. It inspects parsed metadata and track structure without modifying media or generating an anonymous copy. No findings do not mean the file is anonymous; review picture, sound, filenames, and reports yourself.</p></details>
+<details><summary>Which Macs can run the test build?</summary><p>The test build is intended for Macs with Apple silicon (M-series chips) running macOS 14 or later. Intel Macs are not supported. Read the test-build installation notes before installing.</p></details>
+</div></section>
+  <section class="container download-section" id="download" aria-labelledby="download-title"><div><h2 id="download-title">Bring your media.<br>Take the evidence with you.</h2><p>Start with one file. Explore the tools your task needs.</p><p class="download-note" data-download-preparing>Public downloads coming soon</p><div class="download-meta"><span>0.2.0 · Build 82 · Apple Silicon · macOS 14+</span><span>This test build is not notarized by Apple. macOS may prevent it from opening.</span></div><p class="download-note">The current test version is 0.2.0 / Build 82. Public downloads are not available yet. If macOS shows a security warning, read the installation notes first; do not disable security protections.</p><div class="download-links"><a class="text-link" href="guide.html#install">Installation &amp; guide<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a><a class="text-link" href="../release.json">Version and distribution status<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div></div><img src="../assets/app-icon.png?v=20261011-icon" alt="MediaMeta app icon" width="512" height="512" loading="lazy"></section>
+</main><footer class="container site-footer"><div><a class="footer-brand" href="index.html">MediaMeta</a><p>An independent macOS media inspection tool. Not an official MediaInfo product.</p></div><div class="footer-links"><a class="text-link" href="guide.html">Guide<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a><a class="text-link" href="guide.html#privacy">Privacy &amp; data flow<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div></footer>
+</body>
+</html>

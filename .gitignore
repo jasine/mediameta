@@ -1,0 +1,12 @@
+# Website source only. Installers belong to GitHub Releases, never Git/Pages.
+/downloads/
+/dist/
+/.build/
+/node_modules/
+*.dmg
+*.zip
+*.pkg
+*.dSYM/
+.env
+.env.*
+.DS_Store
