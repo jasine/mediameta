@@ -31,15 +31,24 @@ does not publish application binaries or create GitHub Releases.
 
 ## Downloads and distribution status
 
-Public downloads are not available yet. `release.json` describes the referenced
-**test build**, not an available public release. The test build uses ad-hoc
-signing and has not been notarized by Apple.
+Public test release: **v0.1**. The app reports **0.2.0 / Build 83**.
+This release preserves the current free-use behavior; purchase activation is not
+enabled in this build. Apple silicon Macs only, macOS 14 or later.
 
-After distribution approval, attach approved installers and SHA-256 checksums to
-**GitHub Releases** and update the website with those release asset URLs. Do not
-commit DMG/ZIP files, models, debug symbols or internal build/audit reports here.
-Licensing, signing/notarization and clean-machine installation checks must be
-resolved before public distribution; this source separation is not approval.
+- [Release notes and assets](https://github.com/jasine/mediameta/releases/tag/v0.1)
+- [DMG installer](https://github.com/jasine/mediameta/releases/download/v0.1/MediaMeta-arm64.dmg)
+- [ZIP alternative](https://github.com/jasine/mediameta/releases/download/v0.1/MediaMeta-arm64.zip)
+- [Version, size and SHA-256 manifest](https://github.com/jasine/mediameta/releases/download/v0.1/MediaMeta-arm64.json)
+- [DMG SHA-256](https://github.com/jasine/mediameta/releases/download/v0.1/MediaMeta-arm64.dmg.sha256)
+
+**Test distribution:** ad-hoc signed, not Developer ID signed or Apple-notarized.
+Clean-machine installation and all supported macOS versions have not been
+verified. Follow the website installation notes; do not disable macOS security
+protections globally. Bundled third-party notices remain in the app.
+
+`release.json` contains the reviewed download URLs and installer hashes.
+Installers are Release attachments, not part of website Git history. Do not
+commit binaries, models, debug symbols, credentials or internal audit reports.
 
 ## Editing
 

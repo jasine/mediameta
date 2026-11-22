@@ -1,11 +1,29 @@
 {
   "version": "0.2.0",
-  "build": "82",
+  "build": "83",
   "architecture": "arm64",
   "minimumSystemVersion": "14.0",
   "distribution": "local-test",
   "signing": "ad-hoc",
   "notarized": false,
-  "status": "preparing",
-  "downloadAvailable": false
+  "status": "available",
+  "downloadAvailable": true,
+  "tag": "v0.1",
+  "releaseURL": "https://github.com/jasine/mediameta/releases/tag/v0.1",
+  "downloadURLs": {
+    "MediaMeta-arm64.dmg": "https://github.com/jasine/mediameta/releases/download/v0.1/MediaMeta-arm64.dmg",
+    "MediaMeta-arm64.zip": "https://github.com/jasine/mediameta/releases/download/v0.1/MediaMeta-arm64.zip",
+    "MediaMeta-arm64.json": "https://github.com/jasine/mediameta/releases/download/v0.1/MediaMeta-arm64.json",
+    "MediaMeta-arm64.dmg.sha256": "https://github.com/jasine/mediameta/releases/download/v0.1/MediaMeta-arm64.dmg.sha256"
+  },
+  "assets": {
+    "MediaMeta-arm64.dmg": {
+      "bytes": 136567131,
+      "sha256": "cec55324b1e6712a7ba2286c4106e71bec516fd0af5ca204fae5842e54d33893"
+    },
+    "MediaMeta-arm64.zip": {
+      "bytes": 133174233,
+      "sha256": "1d1a9bc08360c1d237e2ca39475b90119a4b889d11719c8561ec3a0212741f85"
+    }
+  }
 }
