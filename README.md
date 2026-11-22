@@ -13,17 +13,18 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory .
 Open `http://127.0.0.1:8765/` (Chinese) or `/en/` (English).
 The site is plain HTML/CSS/JavaScript with local assets and no build step.
 
-## GitHub Pages setup (not deployed yet)
+## Public repository and GitHub Pages
 
-1. Create a public GitHub repository named `mediameta-public`.
-2. Push only this repository's fresh `main` branch; do not copy any private app
-   repository history, branches, tags or credentials.
-3. In Settings → Pages, choose **Deploy from a branch**, **main**, **/(root)**.
-   `.nojekyll` tells Pages to serve the static files without Jekyll processing.
-4. Verify both languages, images, navigation and distribution status at the
-   project-site path `/mediameta-public/`.
+- Repository: https://github.com/jasine/mediameta
+- Website: https://jasine.github.io/mediameta/
+- Publishing source: **main**, **/(root)**, using **Deploy from a branch**.
+  `.nojekyll` serves the checked-in static files without Jekyll processing.
+- Both Chinese and English pages support the project-site prefix `/mediameta/`.
 
-Nothing in this checkout enables hosting or publishes a release automatically.
+Only this repository's fresh website history is published. Do not push the
+private app repository's history, branches, tags or credentials to this remote.
+Pushing `main` updates the website after GitHub Pages finishes deployment; it
+does not publish application binaries or create GitHub Releases.
 
 ## Downloads and distribution status
 
