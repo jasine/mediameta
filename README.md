@@ -16,10 +16,13 @@ The site is plain HTML/CSS/JavaScript with local assets and no build step.
 ## Public repository and GitHub Pages
 
 - Repository: https://github.com/jasine/mediameta
-- Website: https://jasine.github.io/mediameta/
+- Website: https://mediameta.context-tech.com/
+- Original Pages address: https://jasine.github.io/mediameta/ (redirects to the custom domain)
 - Publishing source: **main**, **/(root)**, using **Deploy from a branch**.
   `.nojekyll` serves the checked-in static files without Jekyll processing.
-- Both Chinese and English pages support the project-site prefix `/mediameta/`.
+- `CNAME` and the Pages custom-domain setting use `mediameta.context-tech.com`;
+  its DNS CNAME points to `jasine.github.io`. HTTPS is enforced once the certificate is ready.
+- Both Chinese and English pages support the custom-domain root and the project-site prefix `/mediameta/`.
 
 Only this repository's fresh website history is published. Do not push the
 private app repository's history, branches, tags or credentials to this remote.
