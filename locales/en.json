@@ -130,6 +130,7 @@
   "本地 AI 与 OCR": "Local AI & OCR",
   "本地 AI 与 OCR 在本机处理，不需要上传媒体。结果用于定位与复核，不是内容真实性或全面质量认证。诊断与主动链接请求属于单独的数据流，见隐私说明。": "Local AI and OCR process media on your Mac without requiring media uploads. Results help you locate and review content, not certify authenticity or overall quality. Diagnostics and explicit link requests are separate data flows described in the privacy guide.",
   "本地媒体解析、对比、检查、AI 与 OCR 不需要上传媒体；主动启动线上链接检查会向你指定的目标发出网络请求。解析 worker 的进程隔离不是操作系统权限沙盒。": "Local parsing, comparison, checks, AI, and OCR do not require media uploads. Explicit online link checks send requests to your chosen target. Worker process isolation is not an operating-system permissions sandbox.",
+  "本网站使用 Cloudflare Web Analytics 收集匿名的访问指标，不关联媒体内容。": "This website uses Cloudflare Web Analytics to collect aggregate, cookieless traffic metrics and does not associate them with your media.",
   "本页内容": "On this page",
   "查看 AI 与 OCR 用法": "Explore AI & OCR",
   "查看参数与原始信息": "Parameters & raw information",
