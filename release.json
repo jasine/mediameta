@@ -1,29 +1,29 @@
 {
-  "version": "0.2.2",
-  "build": "101",
+  "version": "0.2.3",
+  "build": "106",
   "architecture": "arm64",
   "minimumSystemVersion": "14.0",
-  "distribution": "local-test",
-  "signing": "ad-hoc",
-  "notarized": false,
+  "distribution": "developer-id",
+  "signing": "Developer ID",
+  "notarized": true,
   "status": "available",
   "downloadAvailable": true,
-  "tag": "v0.2.2",
-  "releaseURL": "https://github.com/jasine/mediameta/releases/tag/v0.2.2",
+  "tag": "v0.2.3",
+  "releaseURL": "https://github.com/jasine/media-meta/releases/tag/v0.2.3",
   "downloadURLs": {
-    "MediaMeta-arm64.dmg": "https://github.com/jasine/mediameta/releases/download/v0.2.2/MediaMeta-arm64.dmg",
-    "MediaMeta-arm64.zip": "https://github.com/jasine/mediameta/releases/download/v0.2.2/MediaMeta-arm64.zip",
-    "MediaMeta-arm64.json": "https://github.com/jasine/mediameta/releases/download/v0.2.2/MediaMeta-arm64.json",
-    "MediaMeta-arm64.dmg.sha256": "https://github.com/jasine/mediameta/releases/download/v0.2.2/MediaMeta-arm64.dmg.sha256"
+    "MediaMeta-arm64.dmg": "https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.dmg",
+    "MediaMeta-arm64.zip": "https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.zip",
+    "MediaMeta-arm64.json": "https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.json",
+    "MediaMeta-arm64.dmg.sha256": "https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.dmg.sha256"
   },
   "assets": {
     "MediaMeta-arm64.dmg": {
-      "bytes": 197311566,
-      "sha256": "a9c6f7b94f17879780296141f1324172e15048bc421fca4f265c3a987f90ab5e"
+      "bytes": 197446071,
+      "sha256": "250832f3261436aadf78951f740afaae7db3265283b947d065a2cae5185ce8d4"
     },
     "MediaMeta-arm64.zip": {
-      "bytes": 189099968,
-      "sha256": "c0d50cf996dfe5b26682cdc88741aec3db1244b7b78c7363731a21933d6f4c8a"
+      "bytes": 189224292,
+      "sha256": "29d99eaf024e6c0cbd541ae86806a524f7f374292c06ed8322a55593093f40c5"
     }
   }
 }

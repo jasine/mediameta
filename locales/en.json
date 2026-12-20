@@ -105,7 +105,6 @@
   "开发者工具与自动化": "Developer tools & automation",
   "当前 App 使用 Sentry 故障诊断，有效配置下新安装默认开启，保留用户明确关闭的偏好；可以在设置中关闭。诊断开启时可能向外部服务发送事件，不能描述为完全不联网或无遥测。": "The app uses Sentry diagnostics, enabled by default for new installs when configured, while preserving an explicit opt-out. Disable them in Settings. Events may be sent to an external service when enabled; the app is not entirely network-free or telemetry-free.",
   "当前文件的「检查」区分别管理技术检查、画面与声音检查及参数清单。技术工具可检查 MP4 索引与分片结构、时间轴和主动解码，显示实际范围、未知与失败，不生成全文件无问题的保证。": "The current file’s Check area distinguishes technical checks, picture and sound checks, and parameter checklists. Inspect MP4 indexing and fragmentation, timelines, or decoding, with actual coverage, unknowns, and failures—not a whole-file guarantee.",
-  "当前测试包只有本地临时签名（ad-hoc），尚未使用 Apple Developer ID 验证开发者身份，也未通过 Apple 公证。这些是测试包的分发限制，不代表已获得 Apple 的安全审核。遇到安全提示时，请暂停安装，确认来源与版本，不要关闭安全保护或移除隔离属性。": "The test package has only a local ad-hoc signature. It is not signed with an Apple Developer ID to verify the developer’s identity, and it has not been notarized by Apple. These are limitations of this test distribution, not an Apple security approval. If a security warning appears, pause installation and verify the source and version. Do not disable security protections or remove quarantine attributes.",
   "当前测试版已内置 MediaInfoLib、ffprobe / ffmpeg 与 AI / OCR 模型，无需额外安装 Python 或媒体工具。可在设置中查看工具状态，首次本地识别不需要下载模型。": "The current test build includes MediaInfoLib, ffprobe / ffmpeg, and AI / OCR models. No extra Python or media-tool installation is needed. Check tool status in Settings; local recognition needs no first-run model download.",
   "打开 DMG，将 MediaMeta.app 拖到 Applications，然后推出磁盘映像。只使用可信来源的构建；如果系统拒绝打开，不要关闭安全保护、移除隔离属性或绕过系统提示。": "Open the DMG, drag MediaMeta.app to Applications, then eject the disk image. Use trusted builds only. If macOS refuses to open it, do not disable protections, remove quarantine attributes, or bypass the warning.",
   "批量清单可导出 CI 命令、JUnit 和机器检查 JSON，对比可导出机器回归 JSON。需要在 macOS runner 准备可信 CLI 与工具；未知规则不能算通过。": "Export CI commands, JUnit, and machine-check JSON from batch checklists, and machine regression JSON from comparisons. Prepare trusted CLI tools on a macOS runner; unknown rules are not passes.",
@@ -164,7 +163,6 @@
   "沿轨迹复核，不把编号当身份": "Review tracks without treating IDs as identity",
   "流程示意，非应用截图。实际字段取决于解析结果；模板不是质量认证。": "Workflow illustration, not an app screenshot. Available fields depend on parsing; a template is not quality certification.",
   "测试包能在什么电脑运行？": "Which Macs can run the test build?",
-  "测试版尚未通过 Apple 公证，macOS 可能阻止打开。": "This test build is not notarized by Apple. macOS may prevent it from opening.",
   "添加与整理": "Add & organize",
   "点击「添加文件」或拖入文件、文件夹，支持多选与递归扫描。资料库可搜索、筛选和排序，解析队列可暂停、取消、重试。移除列表条目不删除磁盘源文件。": "Click Add files or drop in files and folders, with multiple selection and recursive scanning. Search, filter, and sort the library; pause, cancel, or retry parsing. Removing a library entry does not delete its source file.",
   "版本与分发状态": "Version and distribution status",
@@ -226,6 +224,8 @@
   "需要额外安装什么工具？": "Do I need additional tools?",
   "音频不显示帧号。时间戳不完整、存在歧义或超出索引上限时，帧号定位不可用，仍可使用时间码与逐帧操作；不要把不可用的帧号解释为文件损坏。": "Audio has no frame numbers. Incomplete or ambiguous timestamps, or a file exceeding the indexing limit, can make frame-number seeking unavailable; timecode and stepping remain available. An unavailable frame number does not establish file corruption.",
   "音频采样率": "Audio sample rate",
-  "当前下载为 0.2.2 / Build 101 测试版。遇到系统安全提示时，请先查看安装说明，不要关闭安全保护。": "The download is the 0.2.2 / Build 101 test package. If macOS shows a security warning, read the installation notes first; do not disable security protections.",
-  "当前下载为 0.2.2 / Build 101 测试版，面向搭载 Apple 芯片（M 系列）的 Mac，系统要求为 macOS 14 或更新版本，暂不支持 Intel Mac。最低系统要求不代表已在每个系统版本上完成测试。": "The download is the 0.2.2 / Build 101 test package, intended for Macs with Apple silicon (M-series chips) running macOS 14 or later. Intel Macs are not supported. The minimum OS requirement does not mean every OS version has been tested."
+  "Developer ID 签名，已通过 Apple 公证。": "Developer ID signed and Apple notarized.",
+  "当前下载为 0.2.3 / Build 106 测试版。遇到系统安全提示时，请先查看安装说明，不要关闭安全保护。": "The download is the 0.2.3 / Build 106 test package. If macOS shows a security warning, read the installation notes first; do not disable security protections.",
+  "当前下载为 0.2.3 / Build 106 测试版，面向搭载 Apple 芯片（M 系列）的 Mac，系统要求为 macOS 14 或更新版本，暂不支持 Intel Mac。最低系统要求不代表已在每个系统版本上完成测试。": "The download is the 0.2.3 / Build 106 test package, intended for Macs with Apple silicon (M-series chips) running macOS 14 or later. Intel Macs are not supported. The minimum OS requirement does not mean every OS version has been tested.",
+  "当前包使用 Apple Developer ID 签名并通过 Apple 公证；macOS 仍可能显示确认提示。遇到安全提示时，请暂停安装，确认来源与版本，不要关闭安全保护或移除隔离属性。": "The package is signed with an Apple Developer ID and notarized by Apple; macOS may still show a confirmation prompt. If a security warning appears, pause installation and verify the source and version. Do not disable security protections or remove quarantine attributes."
 }
