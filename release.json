@@ -6,12 +6,12 @@
   "status": "available",
   "downloadAvailable": true,
   "tag": "v0.2.3",
-  "releaseURL": "https://github.com/jasine/media-meta/releases/tag/v0.2.3",
+  "releaseURL": "https://github.com/jasine/mediameta/releases/tag/v0.2.3",
   "downloadURLs": {
-    "MediaMeta-arm64.dmg": "https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.dmg",
-    "MediaMeta-arm64.zip": "https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.zip",
-    "MediaMeta-arm64.json": "https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.json",
-    "MediaMeta-arm64.dmg.sha256": "https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.dmg.sha256"
+    "MediaMeta-arm64.dmg": "https://github.com/jasine/mediameta/releases/download/v0.2.3/MediaMeta-arm64.dmg",
+    "MediaMeta-arm64.zip": "https://github.com/jasine/mediameta/releases/download/v0.2.3/MediaMeta-arm64.zip",
+    "MediaMeta-arm64.json": "https://github.com/jasine/mediameta/releases/download/v0.2.3/MediaMeta-arm64.json",
+    "MediaMeta-arm64.dmg.sha256": "https://github.com/jasine/mediameta/releases/download/v0.2.3/MediaMeta-arm64.dmg.sha256"
   },
   "assets": {
     "MediaMeta-arm64.dmg": {
