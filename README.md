@@ -40,7 +40,6 @@ Apple silicon Macs only, macOS 14 or later.
 - [Version, size and SHA-256 manifest](https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.json)
 - [DMG SHA-256](https://github.com/jasine/media-meta/releases/download/v0.2.3/MediaMeta-arm64.dmg.sha256)
 
-**Pre-release distribution:** Developer ID signed and Apple notarized.
 Product distribution terms and clean-machine installation have not been fully
 approved or verified yet. Follow the website installation notes; do not disable
 macOS security protections globally. Bundled third-party notices remain in the app.
