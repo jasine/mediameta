@@ -31,18 +31,17 @@ does not publish application binaries or create GitHub Releases.
 
 ## Downloads and distribution status
 
-Public pre-release: **v0.2.3**. The app reports **0.2.3 / Build 106**.
+Public release: **v0.2.4**. The app reports **0.2.4 / Build 108**.
 Apple silicon Macs only, macOS 14 or later.
 
-- [Release notes and assets](https://github.com/jasine/mediameta/releases/tag/v0.2.3)
-- [DMG installer](https://github.com/jasine/mediameta/releases/download/v0.2.3/MediaMeta-arm64.dmg)
-- [ZIP alternative](https://github.com/jasine/mediameta/releases/download/v0.2.3/MediaMeta-arm64.zip)
-- [Version, size and SHA-256 manifest](https://github.com/jasine/mediameta/releases/download/v0.2.3/MediaMeta-arm64.json)
-- [DMG SHA-256](https://github.com/jasine/mediameta/releases/download/v0.2.3/MediaMeta-arm64.dmg.sha256)
+- [Release notes and assets](https://github.com/jasine/mediameta/releases/tag/v0.2.4)
+- [DMG installer](https://github.com/jasine/mediameta/releases/download/v0.2.4/MediaMeta-arm64.dmg)
+- [ZIP alternative](https://github.com/jasine/mediameta/releases/download/v0.2.4/MediaMeta-arm64.zip)
+- [Version, size and SHA-256 manifest](https://github.com/jasine/mediameta/releases/download/v0.2.4/MediaMeta-arm64.json)
+- [DMG SHA-256](https://github.com/jasine/mediameta/releases/download/v0.2.4/MediaMeta-arm64.dmg.sha256)
 
-Product distribution terms and clean-machine installation have not been fully
-approved or verified yet. Follow the website installation notes; do not disable
-macOS security protections globally. Bundled third-party notices remain in the app.
+Follow the website installation notes; do not disable macOS security
+protections globally. Bundled third-party notices remain in the app.
 
 `release.json` contains the reviewed download URLs and installer hashes.
 Installers are Release attachments, not part of website Git history. Do not
